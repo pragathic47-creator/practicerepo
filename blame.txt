@@ -1,0 +1,20 @@
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  1) GIT EXAM PRACTICAL PROJECT
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  2) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  3) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  4) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  5) This repository is created for practicing Git and GitHub.
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  6) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  7) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  8) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530  9) Topics:
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 10) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 11) 1\. Pull Requests
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 12) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 13) 2\. Repository History
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 14) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 15) 3\. Release Management
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 16) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 17) 4\. Pre-Commit Hooks
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 18) 
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 19) 5\. GitHub Actions
+^f35986f (pragathi 2026-12-30 19:30:37 +0530 20) 
