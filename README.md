@@ -48,3 +48,15 @@ Features:
 
 4\. Git collaboration
 
+
+
+Version 1.1 Updates:
+
+
+
+1\. Added release management information.
+
+2\. Improved project documentation.
+
+3\. Updated repository audit details.
+
