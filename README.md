@@ -1,22 +1,10 @@
-GIT EXAM PRACTICAL PROJECT
+NEW FEATURE
 
 
 
-This repository is created for practicing Git and GitHub.
+This project demonstrates collaborative development
 
-
-
-Topics:
-
-1\. Pull Requests
-
-2\. Repository History
-
-3\. Release Management
-
-4\. Pre-Commit Hooks
-
-5\. GitHub Actions
+using Git branches and Pull Requests.
 
 
 
